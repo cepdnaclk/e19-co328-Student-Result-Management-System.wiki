@@ -1,0 +1,7 @@
+- src
+  - main/java/acadeetrics
+    - controllers
+      - api - endpoints= handlers for the REST api
+      - web - endpoint handlers for HTML pages
+    - resources
+      - templates - place HTML pages and templates here
